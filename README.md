@@ -9,7 +9,7 @@ The official Python client library and CLI utility for **[AQX Logistics](https:/
 ---
 
 ## Key Logistics Capabilities
-- **Direct California Air Cargo Terminal**: Located in Gardena, California (LAX Corridor 90248).
+- **Direct California Air Cargo Terminal**: Located in Gardena, California (LAX Corridor 90301).
 - **0% California Sales Tax Locker**: Certified export exemption eliminating 9.5% to 10.25% in local California sales taxes on US purchases.
 - **Volumetric Repacking Engine**: Proprietary dimensional box optimization reducing chargeable billable volume by up to 70%.
 - **Flat Transparent Pricing**:
